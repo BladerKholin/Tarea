@@ -1,0 +1,61 @@
+equation_id,difficulty,domain,model_name,n_used,avg_sim_retrieved,avg_sim_used,gap_value,error
+BAJA_01,Baja,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+BAJA_01,Baja,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+BAJA_02,Baja,Informática,gemma3n:e4b,1,0.7447,0.7139,0.0308,
+BAJA_02,Baja,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,JSON Decode Error
+BAJA_03,Baja,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+BAJA_03,Baja,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+BAJA_04,Baja,Informática,gemma3n:e4b,1,0.7191,0.7088,0.0104,
+BAJA_04,Baja,Mecánica,gemma3n:e4b,1,0.7191,0.7088,0.0104,
+BAJA_05,Baja,Informática,gemma3n:e4b,1,0.6955,0.6917,0.0038,
+BAJA_05,Baja,Mecánica,gemma3n:e4b,1,0.6955,0.6917,0.0038,
+BAJA_06,Baja,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+BAJA_06,Baja,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+BAJA_07,Baja,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,JSON Decode Error
+BAJA_07,Baja,Mecánica,gemma3n:e4b,1,0.7379,0.7261,0.0118,
+BAJA_08,Baja,Informática,gemma3n:e4b,1,0.7157,0.6965,0.0192,
+BAJA_08,Baja,Mecánica,gemma3n:e4b,4,0.7072,0.7020,0.0052,
+BAJA_09,Baja,Informática,gemma3n:e4b,3,0.7717,0.7627,0.0089,
+BAJA_09,Baja,Mecánica,gemma3n:e4b,1,0.7820,0.7552,0.0268,
+BAJA_10,Baja,Informática,gemma3n:e4b,1,0.7331,0.7264,0.0067,
+BAJA_10,Baja,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+MEDIA_01,Media,Informática,gemma3n:e4b,1,0.7107,0.6879,0.0228,
+MEDIA_01,Media,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+MEDIA_02,Media,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,No JSON found
+MEDIA_02,Media,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+MEDIA_03,Media,Informática,gemma3n:e4b,1,0.7617,0.7134,0.0482,
+MEDIA_03,Media,Mecánica,gemma3n:e4b,1,0.7617,0.7134,0.0482,
+MEDIA_04,Media,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,JSON Decode Error
+MEDIA_04,Media,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,JSON Decode Error
+MEDIA_05,Media,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+MEDIA_05,Media,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+MEDIA_06,Media,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+MEDIA_06,Media,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+MEDIA_07,Media,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,JSON Decode Error
+MEDIA_07,Media,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+MEDIA_08,Media,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+MEDIA_08,Media,Mecánica,gemma3n:e4b,1,0.6892,0.6711,0.0181,
+MEDIA_09,Media,Informática,gemma3n:e4b,1,0.7455,0.7302,0.0153,
+MEDIA_09,Media,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,No JSON found
+MEDIA_10,Media,Informática,gemma3n:e4b,1,0.7493,0.7301,0.0192,
+MEDIA_10,Media,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+ALTA_01,Alta,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,No JSON found
+ALTA_01,Alta,Mecánica,gemma3n:e4b,1,0.7325,0.7147,0.0178,
+ALTA_02,Alta,Informática,gemma3n:e4b,1,0.7672,0.7447,0.0225,
+ALTA_02,Alta,Mecánica,gemma3n:e4b,1,0.7672,0.7447,0.0225,
+ALTA_03,Alta,Informática,gemma3n:e4b,1,0.8088,0.7314,0.0774,
+ALTA_03,Alta,Mecánica,gemma3n:e4b,2,0.7746,0.7662,0.0084,
+ALTA_04,Alta,Informática,gemma3n:e4b,1,0.7393,0.7108,0.0285,
+ALTA_04,Alta,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+ALTA_05,Alta,Informática,gemma3n:e4b,1,0.7281,0.7235,0.0046,
+ALTA_05,Alta,Mecánica,gemma3n:e4b,1,0.7281,0.7235,0.0046,
+ALTA_06,Alta,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+ALTA_06,Alta,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,JSON Decode Error
+ALTA_07,Alta,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+ALTA_07,Alta,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,
+ALTA_08,Alta,Informática,gemma3n:e4b,1,0.7731,0.7479,0.0252,
+ALTA_08,Alta,Mecánica,gemma3n:e4b,0,0.0000,0.0000,0.0000,No JSON found
+ALTA_09,Alta,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,No JSON found
+ALTA_09,Alta,Mecánica,gemma3n:e4b,1,0.7137,0.6968,0.0168,
+ALTA_10,Alta,Informática,gemma3n:e4b,0,0.0000,0.0000,0.0000,No JSON found
+ALTA_10,Alta,Mecánica,gemma3n:e4b,1,0.7550,0.7217,0.0333,
